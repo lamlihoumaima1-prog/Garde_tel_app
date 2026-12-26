@@ -1,0 +1,11 @@
+{
+  "name": " Smart gard",
+  "description": "High-security local community platform for Les Mureaux (78130) featuring an Air-Gapped Security Assistant gatekeeper, 3x3 composite passcode verification, and a Gemini-powered bilingual Arabic/French community square.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
